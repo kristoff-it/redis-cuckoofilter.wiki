@@ -13,9 +13,7 @@ Bloom filter implementations might not include this
 extension and it will result in a far worse memory-performance
 tradeoff than using Cuckoo.
 - **Hashing-function agnosticism**:
-Especially in the remote-server case this is pretty good to have,
-as it frees you from the choice of either sending a lot of bytes
-through the wire.
+Less bytes to send through the wire.
 - **Reliable error rates**:
 If staying under a specific error rate is important to your 
 application and you would prefer hard failure over degradation
