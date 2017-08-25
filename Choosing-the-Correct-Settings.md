@@ -27,4 +27,5 @@ The choice of bucket size has been fixed inside the code for performance reasons
 
 Redis' main bottlenecks are connection speed and memory bandwidth. The first bottleneck is addressed by making the interfaces of this module accept a {hash, fprint} tuple instead of the full item, while the second is addressed by making sure that the code makes parsimonious use of memory.
 
-For this reason each bucket is word of half-word aligned and a `CF.CHECK` request is resolved in a maximum of 2 memory reads (1 read per bucket, 2 possible buckets per item). For this reason filters with `fpsize` equal to `4` have only 2 items per bucket so that a single word-aligned read can fetch a full bucket.
+For this reason each bucket is word of half-word aligned and a `CF.CHECK` request is resolved in a maximum of 2 memory reads (1 read per bucket, 2 possible buckets per item).
+This means that filters with `fpsize` equal to `4` have only 2 items per bucket so that a single word-aligned read can fetch a full bucket.
