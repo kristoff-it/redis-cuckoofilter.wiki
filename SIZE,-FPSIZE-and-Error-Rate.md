@@ -1,4 +1,4 @@
-SIZE, FPSIZE and Error Rate
+`SIZE`, FPSIZE and Error Rate
 =========================
 What follows is a short guide to help you choose the best settings for your application.
 If you need further information please consult the original paper.
