@@ -20,7 +20,8 @@ application and you would prefer hard failure over degradation
 of performance (potentially relevant for distributed systems),
 with Cuckoo filters you can choose a filter size and a 
 fingerprint size to set the maximum error rate under a defined
-threshold.
+threshold. If instead you value flexibility then consider a 
+Bloom filter.
 
 Why choose Bloom over Cuckoo
 ----------------------------
